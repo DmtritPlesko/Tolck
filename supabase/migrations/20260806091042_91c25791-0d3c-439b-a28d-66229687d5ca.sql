@@ -1,0 +1,1 @@
+REVOKE EXECUTE ON FUNCTION public.recommend_feed_modules(text, text, text[], text, text[], integer, numeric) FROM anon;

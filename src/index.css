@@ -1,0 +1,225 @@
+/* Fonts loaded asynchronously via index.html to avoid render-blocking @import */
+
+@font-face {
+  font-family: 'Some Time Later';
+  src: url('/fonts/some-time-later.otf?v=3') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0400-04FF, U+0500-052F;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Tilman - Bright Kids EdTech Design System */
+
+@layer base {
+  :root {
+    /* Vibrant blue background like the reference */
+    --background: 225 100% 97%;
+    --foreground: 225 50% 15%;
+
+    /* Cards with clean white */
+    --card: 0 0% 100%;
+    --card-foreground: 225 50% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 225 50% 15%;
+
+    /* Primary - Vibrant Blue (like ToDoDo reference) */
+    --primary: 225 85% 55%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Secondary - Bright Yellow */
+    --secondary: 45 100% 55%;
+    --secondary-foreground: 225 50% 15%;
+
+    /* Muted - Soft blue */
+    --muted: 225 30% 94%;
+    --muted-foreground: 225 20% 45%;
+
+    /* Accent - Vibrant Orange */
+    --accent: 25 95% 55%;
+    --accent-foreground: 0 0% 100%;
+
+    /* Destructive - Coral */
+    --destructive: 0 85% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 225 20% 88%;
+    --input: 225 20% 92%;
+    --ring: 225 85% 55%;
+
+    --radius: 1.25rem;
+
+    /* Custom colors for kids theme - vibrant palette */
+    --success: 145 70% 45%;
+    --warning: 45 100% 55%;
+    --info: 200 90% 55%;
+    --purple: 270 70% 60%;
+    --pink: 330 80% 65%;
+    --coral: 15 85% 60%;
+    --green: 145 70% 50%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(225 85% 55%), hsl(245 80% 60%));
+    --gradient-secondary: linear-gradient(135deg, hsl(45 100% 55%), hsl(35 100% 55%));
+    --gradient-accent: linear-gradient(135deg, hsl(25 95% 55%), hsl(15 90% 55%));
+    --gradient-fun: linear-gradient(135deg, hsl(270 70% 60%), hsl(330 80% 65%));
+    --gradient-success: linear-gradient(135deg, hsl(145 70% 45%), hsl(165 75% 50%));
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 225 50% 15%;
+    --sidebar-primary: 225 85% 55%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 225 30% 94%;
+    --sidebar-accent-foreground: 225 50% 15%;
+    --sidebar-border: 225 20% 88%;
+    --sidebar-ring: 225 85% 55%;
+  }
+
+  .dark {
+    --background: 225 40% 10%;
+    --foreground: 45 30% 95%;
+
+    --card: 225 30% 15%;
+    --card-foreground: 45 30% 95%;
+
+    --popover: 225 30% 15%;
+    --popover-foreground: 45 30% 95%;
+
+    --primary: 225 80% 60%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 45 95% 55%;
+    --secondary-foreground: 225 50% 15%;
+
+    --muted: 225 25% 20%;
+    --muted-foreground: 225 15% 65%;
+
+    --accent: 25 90% 55%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 75% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 225 25% 25%;
+    --input: 225 25% 22%;
+    --ring: 225 80% 60%;
+
+    --sidebar-background: 225 30% 12%;
+    --sidebar-foreground: 45 30% 95%;
+    --sidebar-primary: 225 80% 60%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 225 25% 20%;
+    --sidebar-accent-foreground: 45 30% 95%;
+    --sidebar-border: 225 25% 25%;
+    --sidebar-ring: 225 80% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-nunito;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-extrabold;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary text-primary-foreground font-bold py-4 px-8 rounded-2xl 
+           shadow-lg hover:shadow-xl transform hover:-translate-y-1 
+           transition-all duration-200 active:scale-95;
+  }
+
+  .btn-secondary {
+    @apply bg-secondary text-secondary-foreground font-bold py-4 px-8 rounded-2xl 
+           shadow-lg hover:shadow-xl transform hover:-translate-y-1 
+           transition-all duration-200 active:scale-95;
+  }
+
+  .btn-accent {
+    @apply bg-accent text-accent-foreground font-bold py-4 px-8 rounded-2xl 
+           shadow-lg hover:shadow-xl transform hover:-translate-y-1 
+           transition-all duration-200 active:scale-95;
+  }
+
+  .card-kid {
+    @apply bg-card rounded-3xl shadow-xl p-6 border-4 border-transparent
+           hover:border-primary/30 transition-all duration-300;
+  }
+
+  .xp-badge {
+    @apply inline-flex items-center gap-1 bg-warning/20 text-warning 
+           font-bold px-3 py-1 rounded-full text-sm;
+  }
+
+  .streak-badge {
+    @apply inline-flex items-center gap-1 bg-destructive/20 text-destructive 
+           font-bold px-3 py-1 rounded-full text-sm;
+  }
+}
+
+@layer utilities {
+  .gradient-primary {
+    background: var(--gradient-primary);
+  }
+
+  .gradient-secondary {
+    background: var(--gradient-secondary);
+  }
+
+  .gradient-accent {
+    background: var(--gradient-accent);
+  }
+
+  .gradient-fun {
+    background: var(--gradient-fun);
+  }
+
+  .text-gradient {
+    @apply bg-clip-text text-transparent;
+    background: var(--gradient-primary);
+  }
+
+  .bounce-hover {
+    @apply transition-transform duration-200 hover:scale-110 active:scale-95;
+  }
+
+  .wiggle {
+    animation: wiggle 0.5s ease-in-out;
+  }
+
+  @keyframes wiggle {
+    0%, 100% { transform: rotate(0deg); }
+    25% { transform: rotate(-5deg); }
+    75% { transform: rotate(5deg); }
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+  }
+
+  .animate-float {
+    animation: float 3s ease-in-out infinite;
+  }
+
+  @keyframes pulse-glow {
+    0%, 100% { box-shadow: 0 0 20px hsl(var(--primary) / 0.3); }
+    50% { box-shadow: 0 0 40px hsl(var(--primary) / 0.5); }
+  }
+
+  .animate-pulse-glow {
+    animation: pulse-glow 2s ease-in-out infinite;
+  }
+}

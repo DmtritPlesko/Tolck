@@ -1,0 +1,1 @@
+CREATE POLICY "Parents/teachers can update relationships" ON public.user_relationships FOR UPDATE USING (auth.uid() = parent_user_id) WITH CHECK (auth.uid() = parent_user_id);

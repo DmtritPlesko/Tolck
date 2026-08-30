@@ -1,0 +1,14 @@
+CREATE INDEX IF NOT EXISTS idx_lesson_blocks_lesson_id ON public.lesson_blocks(lesson_id);
+CREATE INDEX IF NOT EXISTS idx_lessons_module_id ON public.lessons(module_id);
+CREATE INDEX IF NOT EXISTS idx_modules_course_id ON public.modules(course_id);
+CREATE INDEX IF NOT EXISTS idx_lesson_progress_user_id ON public.lesson_progress(user_id);
+CREATE INDEX IF NOT EXISTS idx_lesson_progress_lesson_id ON public.lesson_progress(lesson_id);
+CREATE INDEX IF NOT EXISTS idx_user_answers_user_id ON public.user_answers(user_id);
+CREATE INDEX IF NOT EXISTS idx_word_mastery_user_id ON public.word_mastery(user_id);
+CREATE INDEX IF NOT EXISTS idx_daily_goals_user_id ON public.daily_goals(user_id);
+CREATE INDEX IF NOT EXISTS idx_words_module_id ON public.words(module_id);
+CREATE INDEX IF NOT EXISTS idx_words_lesson_id ON public.words(lesson_id);
+CREATE INDEX IF NOT EXISTS idx_lesson_activities_lesson_id ON public.lesson_activities(lesson_id);
+CREATE INDEX IF NOT EXISTS idx_student_assignments_student_id ON public.student_assignments(student_id);
+CREATE INDEX IF NOT EXISTS idx_user_relationships_child ON public.user_relationships(child_user_id);
+CREATE INDEX IF NOT EXISTS idx_user_relationships_parent ON public.user_relationships(parent_user_id);

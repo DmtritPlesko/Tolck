@@ -1,0 +1,50 @@
+project_id = "vdziqviwzqwszgyylayt"
+
+[functions.analyze-text]
+verify_jwt = false
+
+[functions.generate-exercises]
+verify_jwt = false
+
+[functions.text-to-speech]
+verify_jwt = false
+
+[functions.send-invitation]
+verify_jwt = false
+
+[functions.extract-text]
+verify_jwt = false
+
+[functions.generate-cover]
+verify_jwt = false
+
+[functions.generate-mini-course]
+verify_jwt = false
+
+[functions.analyze-language]
+verify_jwt = false
+
+[functions.generate-cultural-fact]
+verify_jwt = false
+
+[functions.pedagogical-engine]
+verify_jwt = false
+
+
+[functions.generate-exercise-content]
+verify_jwt = false
+
+[functions.translate-word]
+verify_jwt = false
+
+[functions.cache-teacher-examples]
+verify_jwt = false
+
+[functions.process-email-queue]
+verify_jwt = true
+
+
+
+
+[functions.generate-starter-vocabulary]
+verify_jwt = false

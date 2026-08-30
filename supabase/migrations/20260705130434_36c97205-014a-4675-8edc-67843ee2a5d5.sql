@@ -1,0 +1,1 @@
+DROP POLICY IF EXISTS "Authenticated can view language catalog" ON public.language_profiles;

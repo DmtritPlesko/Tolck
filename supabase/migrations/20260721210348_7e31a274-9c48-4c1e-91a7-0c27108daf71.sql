@@ -1,0 +1,1 @@
+ALTER TABLE public.user_relationships ADD COLUMN IF NOT EXISTS assigned_language text;
